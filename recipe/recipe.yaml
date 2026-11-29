@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: SpeechRecognition
-  version: "3.17.0"
+  version: "3.18.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://github.com/Uberi/speech_recognition/archive/${{ version }}.tar.gz
-  sha256: b723e0423a282940dcadfa6e9ca919a8ccf0313179e1d58a55e0770c3ed13a2e
+  sha256: 7894450cfae20da120cffc4351a7ab3b9960d96decb648f83b913a79d29db299
   patches:
     - libflac.patch
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . --no-deps -vv
 
