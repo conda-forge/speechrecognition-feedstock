@@ -29,6 +29,7 @@ requirements:
     - libflac
     - requests
     - typing-extensions
+    - pluggy
 
 tests:
   - python:
